@@ -11,6 +11,6 @@ describe("person", () => {
   });
 
   test("person is active", () => {
-    expect(person.isActive).toBeFalsy();
+    expect(person.isActive).toBeTruthy();
   });
 });
